@@ -2,7 +2,7 @@
 
 Una web para comprar un billete de tren sin perderse. Está pensada para personas mayores, o para cualquiera que se atasque con los formularios de siempre.
 
-![Pantalla de inicio: un taquillero pregunta a dónde quiere ir](docs/wireframes/img/0-1-inicio.png)
+![Pantalla de inicio: un taquillero pregunta a dónde quiere ir](docs/pantallas/img/0-1-inicio.png)
 
 ## Tres formas de comprar
 
@@ -20,8 +20,8 @@ En los tres se ve el mismo billete, que se va completando. Se puede cambiar de m
 |---|---|
 | Idea y anteproyecto | Hecha |
 | Wireframes | Hecha |
-| UI Kit y diseño visual | Siguiente |
-| Nivel 1: compra paso a paso, sin IA | Pendiente |
+| UI Kit y diseño visual | Hecha |
+| Nivel 1: compra paso a paso, sin IA | Siguiente |
 | Nivel 2: chat con el asistente | Pendiente |
 | Nivel 3: el asistente rellena el billete | Pendiente |
 | Nivel 4: confirmación humana antes de pagar | Pendiente |
@@ -41,7 +41,9 @@ Todavía no hay código que ejecutar.
 
 - [Memoria](docs/memoria.md): el proyecto contado de principio a fin.
 - [Álbum del proyecto](docs/album/README.md): una página por cada decisión importante.
-- [Wireframes](docs/wireframes/README.md): todas las pantallas, con su mapa.
+- [Pantallas](docs/pantallas/README.md): cómo se ve la web.
+- [UI Kit](docs/ui-kit/README.md): colores, letra y piezas.
+- [Wireframes](docs/wireframes/README.md): el esqueleto, con su mapa.
 - [Referencias](docs/referencias.md): estudios y guías consultados.
 
 ## Autor

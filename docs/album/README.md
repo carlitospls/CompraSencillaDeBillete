@@ -19,3 +19,4 @@ Una página por cada decisión importante: qué problema había, qué opciones t
 | 11 | [Menos texto en pantalla](11-menos-texto-en-pantalla.md) | 15 dic 2026 | Vigente |
 | 12 | [Pagar con Stripe](12-pagar-con-stripe.md) | 15 dic 2026 | Vigente |
 | 13 | [Un QR que sirve de verdad](13-un-qr-que-sirve-de-verdad.md) | 15 dic 2026 | Vigente |
+| 14 | [El estilo Cartulina](14-el-estilo-cartulina.md) | 15 dic 2026 | Vigente |

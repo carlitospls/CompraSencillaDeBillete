@@ -25,4 +25,4 @@ Añade un segundo tipo de usuario. Si alguien que no es revisor lee el QR, no ve
 
 ---
 
-[Anterior](12-pagar-con-stripe.md) · [Índice](README.md)
+[Anterior](12-pagar-con-stripe.md) · [Índice](README.md) · [Siguiente](14-el-estilo-cartulina.md)

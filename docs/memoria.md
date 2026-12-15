@@ -1,6 +1,6 @@
 # Memoria del proyecto
 
-Última actualización: 15 de diciembre de 2026. Fase actual: wireframes cerrados, antes del UI Kit.
+Última actualización: 15 de diciembre de 2026. Fase actual: diseño cerrado, antes de empezar el código.
 
 ## De dónde sale
 
@@ -52,8 +52,12 @@ Respecto al anteproyecto se han añadido la cuenta con su álbum, el pago con St
 
 ## Uso de IA
 
-He usado un asistente de IA para dibujar los wireframes, buscar referencias, contrastar opciones y redactar esta documentación. La idea y las decisiones que recoge el álbum son mías.
+He usado un asistente de IA para dibujar los wireframes y el UI Kit, buscar referencias, contrastar opciones y redactar esta documentación. La idea y las decisiones que recoge el álbum son mías.
+
+## El estilo
+
+Se llama [Cartulina](album/14-el-estilo-cartulina.md) y sale de los billetes de tren antiguos. Está explicado pieza a pieza en el [UI Kit](ui-kit/README.md).
 
 ## Siguiente paso
 
-El UI Kit: colores, componentes y estilo retro, sin perder la limpieza ni el contraste.
+El nivel 1: comprar un billete paso a paso, sin IA.
