@@ -1,0 +1,27 @@
+<h2>Su billete</h2>
+<!-- origen y destino -->
+@if (compra().origen) {
+  <p>{{ compra().origen }}</p>
+} @else {
+  <p>..........</p>
+}
+<p>a</p>
+@if (compra().destino) {
+  <p>{{ compra().destino }}</p>
+} @else {
+  <p>..........</p>
+}
+
+<!-- dia -->
+@if (compra().dia) {
+  <p> {{ compra().dia }}</p>
+} @else {
+  <p>..........</p>
+}
+
+<!-- tren -->
+@if (compra().tren) {
+  <p> {{ compra().tren }}</p>
+} @else {
+  <p>..........</p>
+}

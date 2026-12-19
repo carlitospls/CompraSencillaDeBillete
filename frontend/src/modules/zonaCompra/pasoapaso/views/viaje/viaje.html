@@ -1,4 +1,26 @@
 <h1>¿De dónde sale y a dónde va?</h1>
 
+<p>
+  <label for="origen">Salgo de</label>
+  <select id="origen" #origen (change)="ElegirOrigen(origen.value)">
+    <option value="">Elija una estación</option>
+    @for (estacion of estaciones; track estacion) {
+      <option [value]="estacion" [selected]="estacion === compra().origen">{{ estacion }}</option>
+    }
+  </select>
+</p>
+
+<p>
+  <label for="destino">Voy a</label>
+  <select id="destino" #destino (change)="ElegirDestino(destino.value)">
+    <option value="">Elija una estación</option>
+    @for (estacion of estaciones; track estacion) {
+      <option [value]="estacion" [selected]="estacion === compra().destino">{{ estacion }}</option>
+    }
+  </select>
+</p>
 <a routerLink="/" class="btn btn-outline-primary btn-lg">Atrás</a>
 <a routerLink="/pasoapaso/dia" class="btn btn-primary btn-lg">Siguiente</a>
+
+<app-billete></app-billete>
+
