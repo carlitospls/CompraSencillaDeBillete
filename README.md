@@ -16,26 +16,42 @@ En los tres se ve el mismo billete, que se va completando. Se puede cambiar de m
 
 ## En qué punto está
 
-| Fase | Estado |
-|---|---|
-| Idea y anteproyecto | Hecha |
-| Wireframes | Hecha |
-| UI Kit y diseño visual | Hecha |
-| Nivel 1: compra paso a paso, sin IA | Siguiente |
-| Nivel 2: chat con el asistente | Pendiente |
-| Nivel 3: el asistente rellena el billete | Pendiente |
-| Nivel 4: confirmación humana antes de pagar | Pendiente |
-| Nivel 5: voz | Pendiente |
+La web ya arranca y se puede elegir el viaje y el día en Paso a paso, mientras el billete se va rellenando. Todavía no se puede terminar una compra.
 
-Todavía no hay código que ejecutar.
+| Bloque | Al terminarlo, la persona puede… | Estado |
+|---|---|---|
+| Diseño | Ver cómo será la web: pantallas, wireframes y UI Kit | Hecho |
+| Base | Abrir la web y recorrer sus pantallas | Hecho |
+| A. Paso a paso | Preparar su compra, con trenes de ejemplo | En marcha |
+| B. Servidor | Elegir entre trenes que salen de una base de datos | Pendiente |
+| C. Pago y billete | Pagar en modo de prueba y recibir su billete con QR | Pendiente |
+| D. Estilo Cartulina | Usar la web con su diseño definitivo, también en el móvil | Pendiente |
+| E. Asistente | Comprar escribiendo o hablando | Pendiente |
+| F. Cuenta y revisor | Guardar sus billetes en un álbum | Pendiente |
 
-## Tecnología prevista
+Al cerrar el bloque C habrá una primera versión completa, sin IA.
 
-- **Front:** Angular
-- **Back:** Node.js y Express con TypeScript
-- **Base de datos:** MongoDB
-- **Asistente:** CopilotKit con Gemini
-- **Pagos:** Stripe, en modo de prueba
+## Cómo arrancarla
+
+Hace falta [Node.js](https://nodejs.org) 26, o la versión más reciente de Node 22 o 24.
+
+```
+cd frontend
+npm install
+npm start
+```
+
+Después se abre `http://localhost:4200` en el navegador.
+
+## Tecnología
+
+| Parte | Con qué | Estado |
+|---|---|---|
+| Front | Angular 22 y Bootstrap 5 | En uso |
+| Back | Node.js y Express con TypeScript | Previsto |
+| Base de datos | MongoDB | Previsto |
+| Pagos | Stripe, en modo de prueba | Previsto |
+| Asistente | CopilotKit con Gemini | Previsto |
 
 ## Documentación
 
